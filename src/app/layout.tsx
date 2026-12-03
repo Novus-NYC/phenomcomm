@@ -4,6 +4,7 @@ import Navbar from "@/lib/components/navbar";
 import Footer from "@/lib/components/footer";
 import Reveals from "@/lib/components/reveals";
 import { site } from "@/lib/site";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 const sans = localFont({
   src: [
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main-content">{children}</main>
         <Footer />
         <Reveals />
+        <Analytics />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

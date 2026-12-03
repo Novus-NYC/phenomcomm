@@ -12,6 +12,7 @@
     "media:download": "python3 scripts/download_media.py"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "next": "^16.3.5",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
